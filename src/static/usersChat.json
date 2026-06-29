@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Marjo795",
+    "message": "Can you confirm whether token ID #1042 was minted on mainnet or testnet?",
+    "time_sent": "2022-12-22T16:20:23.648Z",
+    "message_type": "sent"
+  },
+  {
+    "name": "You",
+    "message": "Mint transaction 0x9f3a...c21b is confirmed on mainnet. Block explorer link is in the campaign audit log.",
+    "time_sent": "2022-12-22T16:20:23.648Z",
+    "message_type": "received"
+  }
+]

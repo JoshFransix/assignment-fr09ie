@@ -1,0 +1,20 @@
+{
+  "short_name": "BLAIEXS",
+  "name": "BLAIEXS",
+  "icons": [
+    {
+      "src": "logo/company-logo-3.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo/company-logo-3.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a"
+}

@@ -1,0 +1,76 @@
+{
+  "marketplaces": [
+    {
+      "id": "opensea",
+      "name": "OpenSea",
+      "description": "Discover, buy, and sell NFTs across Ethereum and Polygon.",
+      "url": "https://opensea.io",
+      "accent": "bg-sky-500"
+    },
+    {
+      "id": "blur",
+      "name": "Blur",
+      "description": "Pro marketplace built for professional NFT traders.",
+      "url": "https://blur.io",
+      "accent": "bg-orange-500"
+    },
+    {
+      "id": "magic-eden",
+      "name": "Magic Eden",
+      "description": "Multi-chain NFT marketplace with strong gaming collections.",
+      "url": "https://magiceden.io",
+      "accent": "bg-violet-500"
+    },
+    {
+      "id": "rarible",
+      "name": "Rarible",
+      "description": "Community-owned marketplace for creators and collectors.",
+      "url": "https://rarible.com",
+      "accent": "bg-yellow-500"
+    }
+  ],
+  "restRoom": [
+    {
+      "id": "immutable",
+      "name": "Immutable",
+      "description": "Web3 gaming platform powering titles like Gods Unchained.",
+      "url": "https://www.immutable.com",
+      "accent": "bg-indigo-500"
+    },
+    {
+      "id": "axie",
+      "name": "Axie Infinity",
+      "description": "Play-to-earn universe with collectible Axie NFTs.",
+      "url": "https://axieinfinity.com",
+      "accent": "bg-blue-600"
+    },
+    {
+      "id": "sandbox",
+      "name": "The Sandbox",
+      "description": "User-generated metaverse with LAND and ASSET NFTs.",
+      "url": "https://www.sandbox.game",
+      "accent": "bg-amber-500"
+    },
+    {
+      "id": "decentraland",
+      "name": "Decentraland",
+      "description": "Virtual world owned and built by its community.",
+      "url": "https://decentraland.org",
+      "accent": "bg-rose-500"
+    },
+    {
+      "id": "gala",
+      "name": "Gala Games",
+      "description": "Blockchain gaming ecosystem and player-owned nodes.",
+      "url": "https://gala.com",
+      "accent": "bg-emerald-500"
+    },
+    {
+      "id": "illuvium",
+      "name": "Illuvium",
+      "description": "Open-world RPG with collectible Illuvial creatures.",
+      "url": "https://illuvium.io",
+      "accent": "bg-cyan-600"
+    }
+  ]
+}

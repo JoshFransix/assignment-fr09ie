@@ -1,0 +1,191 @@
+/**
+ * Dark theme + layout fixes for react-intl-tel-input.
+ * Unlayered; load after vendor main.css and tailwind.css.
+ */
+
+.intl-tel-input {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.intl-tel-input .hide {
+  display: none !important;
+}
+
+.intl-tel-input.allow-dropdown .flag-container {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: auto !important;
+  z-index: 2;
+  width: 56px !important;
+  max-width: 56px;
+  padding: 0;
+}
+
+.intl-tel-input.allow-dropdown .selected-flag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  width: 100% !important;
+  height: 100%;
+  padding: 0 0.25rem;
+  border-right: 1px solid #475569;
+  border-radius: 0.75rem 0 0 0.75rem;
+  background-color: rgb(30 41 59 / 0.9) !important;
+}
+
+.intl-tel-input.allow-dropdown .flag-container:hover .selected-flag {
+  background-color: rgb(51 65 85 / 0.95) !important;
+}
+
+.intl-tel-input .flag-container .arrow {
+  margin-left: 0.125rem;
+  font-size: 8px;
+  color: #94a3b8;
+}
+
+.intl-tel-input .iti-flag {
+  width: 20px;
+  height: 15px;
+  flex-shrink: 0;
+  background-color: transparent !important;
+  background-image: url('/flags.png') !important;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 0 1px rgb(100 116 139 / 0.45);
+}
+
+@media only screen and (-webkit-min-device-pixel-ratio: 2),
+  only screen and (min-resolution: 192dpi),
+  only screen and (min-resolution: 2dppx) {
+  .intl-tel-input .iti-flag {
+    background-image: url('/flags@2x.png') !important;
+    background-size: 5630px 15px;
+  }
+}
+
+.intl-tel-input.allow-dropdown input,
+.intl-tel-input.allow-dropdown input[type='text'],
+.intl-tel-input.allow-dropdown input[type='tel'] {
+  width: 100% !important;
+  height: 2.75rem;
+  margin: 0 !important;
+  padding: 0 1rem 0 60px !important;
+  border: 1px solid #475569;
+  border-radius: 0.75rem;
+  background-color: rgb(15 23 42 / 0.8) !important;
+  color: #f1f5f9;
+  font-size: 0.875rem;
+  font-weight: 500;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.intl-tel-input.allow-dropdown input::placeholder {
+  color: #64748b;
+}
+
+.intl-tel-input.allow-dropdown input:focus {
+  border-color: #6366f1;
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(99 102 241 / 0.3);
+}
+
+/* Country dropdown */
+.intl-tel-input .country-list {
+  position: absolute;
+  z-index: 10000;
+  left: 0 !important;
+  right: auto !important;
+  margin: 0.25rem 0 0 !important;
+  padding: 0.5rem 0 !important;
+  list-style: none;
+  text-align: left;
+  min-width: 100% !important;
+  width: max(100%, 18rem) !important;
+  max-width: min(100vw - 2rem, 22rem);
+  max-height: 14rem !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  white-space: normal !important;
+  border: 1px solid #475569 !important;
+  border-radius: 0.75rem !important;
+  background-color: #0f172a !important;
+  color: #e2e8f0 !important;
+  box-shadow: 0 8px 32px -8px rgb(0 0 0 / 0.55) !important;
+  scrollbar-width: thin;
+  scrollbar-color: #475569 #0f172a;
+}
+
+.intl-tel-input .country-list.dropup {
+  bottom: 100%;
+  margin-bottom: 0.25rem !important;
+  margin-top: 0 !important;
+}
+
+.intl-tel-input .country-list::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.intl-tel-input .country-list::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-radius: 3px;
+}
+
+.intl-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 3px;
+}
+
+.intl-tel-input .country-list::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.intl-tel-input .country-list .country {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem !important;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #cbd5e1 !important;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.intl-tel-input .country-list .country:hover {
+  background-color: #1e293b !important;
+}
+
+.intl-tel-input .country-list .country .country-name {
+  color: #e2e8f0 !important;
+}
+
+.intl-tel-input .country-list .country .dial-code {
+  margin-left: auto;
+  color: #94a3b8 !important;
+}
+
+.intl-tel-input .country-list .country.highlight {
+  background-color: #312e81 !important;
+  color: #e0e7ff !important;
+}
+
+.intl-tel-input .country-list .country.highlight .country-name {
+  color: #e0e7ff !important;
+}
+
+.intl-tel-input .country-list .divider {
+  margin-bottom: 0.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #334155 !important;
+}
+
+.intl-tel-input .country-list .flag-box {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 20px;
+}
