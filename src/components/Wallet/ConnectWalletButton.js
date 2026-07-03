@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useWalletConnect } from '../../hooks/useWalletConnect';
 import { authActionBtnFull } from '../ui';
 import { cn } from '../ui/cn';
+import { getChainId, getNetworkLabel } from '../../utils/ethereum';
 
 /**
  * @param {Object} props
@@ -22,6 +23,15 @@ export const ConnectWalletButton = ({
     useWalletConnect({ persist });
 
   const displayAddress = connectedAddress || walletAddress;
+  const [chainId, setChainId] = useState(null);
+
+  useEffect(() => {
+    if (!displayAddress) {
+      setChainId(null);
+      return;
+    }
+    getChainId().then(setChainId);
+  }, [displayAddress]);
 
   const handleClick = async () => {
     if (connecting) {
@@ -29,8 +39,11 @@ export const ConnectWalletButton = ({
     }
     clearError();
     const address = await connect();
-    if (address && onConnected) {
-      onConnected(address);
+    if (address) {
+      setChainId(await getChainId());
+      if (onConnected) {
+        onConnected(address);
+      }
     }
   };
 
@@ -41,6 +54,9 @@ export const ConnectWalletButton = ({
         <p className="font-mono text-sm text-primary" title={displayAddress}>
           {formattedAddress || displayAddress}
         </p>
+        {chainId !== null && (
+          <p className="mt-1 text-xs text-slate-500">Network: {getNetworkLabel(chainId)}</p>
+        )}
         <button
           type="button"
           className="mt-3 text-sm text-slate-500 underline hover:text-slate-300"
